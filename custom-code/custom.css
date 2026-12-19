@@ -1,0 +1,49 @@
+/* custom-code/custom.css — NOVA TECH WordPress (Astra Theme) Custom CSS */
+/* Dán vào WordPress Customizer -> Additional CSS (Giao diện -> Tùy biến -> CSS bổ sung) */
+
+:root {
+  --novatech-navy: #173b68;
+  --novatech-blue: #2878d0;
+  --novatech-light: #f3f6fa;
+  --novatech-white: #ffffff;
+}
+
+/* Footer layout & typography */
+.site-footer {
+  background-color: var(--novatech-navy);
+  color: var(--novatech-white);
+}
+
+.site-footer a {
+  color: var(--novatech-light);
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+  color: var(--novatech-blue);
+  text-decoration: underline;
+}
+
+.site-footer .widget-title,
+.site-footer h2,
+.site-footer h3 {
+  color: var(--novatech-white);
+  margin-bottom: 12px;
+}
+
+/* Responsive map container for Contact page */
+.novatech-map-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(23, 59, 104, 0.12);
+}
+
+.novatech-map-wrapper iframe {
+  display: block;
+  width: 100%;
+  min-height: 360px;
+  border: 0;
+}
